@@ -1763,7 +1763,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Resource
   startValue: 0
-  maximum: 100
+  maximum: 0
   goal: 0
   variable: {fileID: 11400000, guid: c29979d7d39e3bf41a23d64d6fbc9b17, type: 2}
   resetOnStart: 0
@@ -1809,7 +1809,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Resource
   startValue: 0
-  maximum: 100
+  maximum: 0
   goal: 0
   variable: {fileID: 11400000, guid: 5e6c7e5b74bb1b340b30ed6572757d39, type: 2}
   resetOnStart: 0

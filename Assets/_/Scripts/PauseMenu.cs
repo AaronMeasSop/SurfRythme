@@ -36,8 +36,8 @@ public class PauseMenu : MonoBehaviour
         EventSystem.current.SetSelectedGameObject(null); // Sinon le bouton cliqué reste « Selected »
         menuPanel.SetActive(false);
         Time.timeScale = 1f;
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
         onResume.Invoke();
     }
 

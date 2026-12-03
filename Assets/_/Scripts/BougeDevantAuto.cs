@@ -1,5 +1,6 @@
 using UnityEngine;
 using StarterAssets;
+using UnityEngine.InputSystem;
 using JetBrains.Annotations;
 
 [DefaultExecutionOrder(-100)]
