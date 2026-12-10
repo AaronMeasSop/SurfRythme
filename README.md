@@ -31,8 +31,8 @@ Unity - Starter Assets - CES
 
 | Asset | Type | Auteur | Licence | Source |
 | --- | --- | --- | --- | --- |
-| Girl Rei | Musique | MikitoP | Tous droits réservés (Directives d'utilisation non commerciale de mikitoP) | https://www.youtube.com/watch?v=JW3N-HvU0MA |
-| Girl Rei (MIDI) | MIDI | ChizanP | Tous droits réservés (Directives d'utilisation non commerciale de mikitoP) | https://onlinesequencer.net/4976041
+| Fille Rei | Musique | MikitoP | Tous droits réservés (Directives d'utilisation non commerciale de mikitoP) | https://www.youtube.com/watch?v=JW3N-HvU0MA |
+| Fille Rei (MIDI) | MIDI | ChizanP | Tous droits réservés (Directives d'utilisation non commerciale de mikitoP) | https://onlinesequencer.net/4976041 |
 | Starter Assets - ThirdPerson | Pack | Unity Technologies | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/3d/characters/first-person-third-person-character-controllers-196526 | 
 | SkySeries Freebie | Sky | Avionx | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/2d/textures-materials/sky/sky-series-collection-101490 |
 | POLYGON - Sampler Pack - Art by Synty | Pack 3D | Synty Studios | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-art-by-synty-207048 |
