@@ -37,3 +37,4 @@ https://aaronmeassop.itch.io/rhythm-surf
 | Living Millennium (MIDI) | Guide MIDI (niveau 2) | (Aucun auteur lié) | Oeuvres de fans non commerciales permises, avec crédit | https://onlinesequencer.net/4418984 |
 | Charles | Musique (niveau 3) | Balloon | Tous droits réservés, Oeuvres de fans non commerciales permises, avec crédit | https://www.youtube.com/watch?v=TA5OFS_xX0c |
 | Charles (MIDI) | Guide MIDI (niveau 3) | horsecel | Tous droits réservés, Oeuvres de fans non commerciales permises, avec crédit | https://onlinesequencer.net/3749057 |
+| Nomad | Musique (niveau 3) | Balloon | Tous droits réservés, Oeuvres de fans non commerciales permises, avec crédit | https://www.youtube.com/watch?v=w4gbzaPcAwo |
