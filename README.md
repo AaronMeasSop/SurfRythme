@@ -9,7 +9,7 @@ Techniques d'intégration multimédias
 Collège Montmorency
 
 ## Description
-Un jeu de rythme en style platformer et course en 2.5D. Le joueur doit chercher les notes pour jouer les sons et éviter des obstacles.
+est un jeu de rythme 2.5D où tu navigues un surfeur pour cueillir des notes. Manque trop consécutivement en tu échoue la chanson. Le but est de se rendre jusqu'à la fin de la chanson.
 
 ## Commandes
 - A / D : gauche / droite
