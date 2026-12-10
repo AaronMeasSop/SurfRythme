@@ -16,7 +16,7 @@ Un jeu de rythme en style platformer et course en 2.5D. Le joueur doit chercher 
 - Espace : sauter
 
 ## Lien itch.io 
-https://aaronmeassop.itch.io/rhythm-surf
+https://aaronmeassop.itch.io/surf-rythme
 
 ## Crédits
 
