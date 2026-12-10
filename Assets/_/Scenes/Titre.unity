@@ -176,8 +176,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Garder les deux surfeurs sur leur ligne et cueillir\nles notes au rythme.
-    Chaque surfeur joue une moiti\xE9\nde la chanson : rater une note coupe sa moiti\xE9."
+  m_text: "Cueillir les notes au rythme. Une note\nmanqu\xE9e enl\xE8ve des points
+    de ton HP.\nAtteindre la fin de la chanson pour r\xE9ussir."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 02948e6b7b52da149a2b943f156c63ba, type: 2}
   m_sharedMaterial: {fileID: -4760234991651550961, guid: 02948e6b7b52da149a2b943f156c63ba, type: 2}
@@ -559,7 +559,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -504.5}
+  m_AnchoredPosition: {x: 0, y: -588.2}
   m_SizeDelta: {x: 600, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &300470719
@@ -976,7 +976,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 187}
+  m_AnchoredPosition: {x: 100, y: 55.1}
   m_SizeDelta: {x: 1800, y: 900}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &549762215
@@ -999,8 +999,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Jeu cr\xE9\xE9 par\nDans le cadre du cours\nPolices\nSons\nMusique niveau
-    1\nMusique niveau 2\nMusique niveau 3\n"
+  m_text: "Jeu cr\xE9\xE9 par\nDans le cadre du cours\nSupervis\xE9 par\nContr\xF4les
+    (Starter Assets)\nCam\xE9ra (Cinemachine)\nCiel (Skybox Series Free)\nSons (Soft
+    UI SFX)\nSon note rat\xE9e (SD Rub DJ FX)\nCollision (Collider Event System)\nPolices
+    (Michroma, Orbitron)\nMusique du menu (Interbeing)\nMusique niveau 1 (Shoujo
+    Rei)\nGuide MIDI niveau 1 \nMusique niveau 2 (Living Millenium)\nGuide MIDI niveau
+    2\nMusique niveau 3 (Charles)\nGuide MIDI niveau 3\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 02948e6b7b52da149a2b943f156c63ba, type: 2}
   m_sharedMaterial: {fileID: -4760234991651550961, guid: 02948e6b7b52da149a2b943f156c63ba, type: 2}
@@ -1027,15 +1031,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 48
-  m_fontSizeBase: 48
+  m_fontSize: 32
+  m_fontSizeBase: 32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 1
-  m_VerticalAlignment: 512
+  m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -1477,7 +1481,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 187}
+  m_AnchoredPosition: {x: -100, y: 55.1}
   m_SizeDelta: {x: 1800, y: 900}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &773404187
@@ -1500,9 +1504,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Aaron Siveesna Meas-Sop\nInteractivit\xE9 ludique\nMichroma, Orbitron\nSoft
-    UI SFX par heyheythere\nGirl Rei - MikitoP\nLiving Millennium - iyowa\nCharles
-    - Balloon\n"
+  m_text: "Aaron Siveesna Meas-Sop\nInteractivit\xE9 ludique\nJean-Fran\xE7ois Cartier\nUnity\nUnity\nAvionx\nheyheythere\nSoundReality\nJean-Fran\xE7ois
+    Cartier\nVernon Adams, Matt McInerney\nZeekbazar\nMikitoP\nChizan-P\nIyowa\n-----\nBalloon\nhorsecel "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 02948e6b7b52da149a2b943f156c63ba, type: 2}
   m_sharedMaterial: {fileID: -4760234991651550961, guid: 02948e6b7b52da149a2b943f156c63ba, type: 2}
@@ -1529,15 +1532,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 48
-  m_fontSizeBase: 48
+  m_fontSize: 32
+  m_fontSizeBase: 32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 4
-  m_VerticalAlignment: 512
+  m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -1934,7 +1937,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: RHYTHM SURF
+  m_text: SURF RYTHME
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: e5bd10a66126c5b4d81b5ad89fbd26ff, type: 2}
   m_sharedMaterial: {fileID: 8035767776865521934, guid: e5bd10a66126c5b4d81b5ad89fbd26ff, type: 2}
@@ -2376,7 +2379,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1243161014
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3034,9 +3037,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Naviguer ligne gauche
-
-    Naviguer ligne droite
+  m_text: 'Naviguer
 
     Pause
 
@@ -3686,8 +3687,6 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'A / D
 
-    J / L
-
     Esc.
 
 '
@@ -3872,9 +3871,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'CREDITS
-
-'
+  m_text: "CR\xC9DITS\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: e5bd10a66126c5b4d81b5ad89fbd26ff, type: 2}
   m_sharedMaterial: {fileID: 8035767776865521934, guid: e5bd10a66126c5b4d81b5ad89fbd26ff, type: 2}
@@ -3964,6 +3961,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2077416430}
   - component: {fileID: 2077416429}
+  - component: {fileID: 2077416431}
   m_Layer: 0
   m_Name: AudioBGM
   m_TagString: Untagged
@@ -3986,14 +3984,14 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
+  MinDistance: 2
+  MaxDistance: 20
   Pan2D: 0
   rolloffMode: 0
   BypassEffects: 0
@@ -4028,7 +4026,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -4077,12 +4075,34 @@ Transform:
   m_GameObject: {fileID: 2077416428}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 13.08471, y: -100.88289, z: 304.90277}
+  m_LocalPosition: {x: -6, y: 1, z: -4}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &2077416431
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2077416428}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 30432f44a22b4d943a340a73ed3e5f87, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2093755906
 GameObject:
   m_ObjectHideFlags: 0
