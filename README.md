@@ -1,8 +1,11 @@
-# RhythmSurf
+# Surf Rythme
 
 Aaron Siveesna Meas-Sop
+
 Interactivité ludique | 2026
+
 Techniques d'intégration multimédias
+
 Collège Montmorency
 
 ## Description
@@ -14,18 +17,6 @@ Un jeu de rythme en style platformer et course en 2.5D. Le joueur doit chercher 
 
 ## Lien itch.io 
 https://aaronmeassop.itch.io/rhythm-surf
-
-VISUELS
-Synty Studios - SkySeries
-
-SON
-MikitoP - Soft UI SFX - Online Sequencer
-
-POLICE
-Michroma (Vernon Adams)
-
-OUTILS 
-Unity - Starter Assets - CES
 
 ## Crédits
 
