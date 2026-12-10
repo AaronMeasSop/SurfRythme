@@ -31,11 +31,18 @@ Unity - Starter Assets - CES
 
 | Asset | Type | Auteur | Licence | Source |
 | --- | --- | --- | --- | --- |
-| Girl Rei | Musique | MikitoP | Tous droits réservés (Directives d'utilisation non commerciale de mikitoP) | https://www.youtube.com/watch?v=JW3N-HvU0MA |
-| Girl Rei (MIDI) | MIDI | ChizanP | Tous droits réservés (Directives d'utilisation non commerciale de mikitoP) | https://onlinesequencer.net/4976041
-| Starter Assets - ThirdPerson | Pack | Unity Technologies | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/3d/characters/first-person-third-person-character-controllers-196526 | 
-| SkySeries Freebie | Sky | Avionx | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/2d/textures-materials/sky/sky-series-collection-101490 |
-| POLYGON - Sampler Pack - Art by Synty | Pack 3D | Synty Studios | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-art-by-synty-207048 |
-| Soft UI SFX Free - Cozy UI Sampler | Pack Audio | heyheythere | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/audio/sound-fx/soft-ui-sfx-free-cozy-ui-sampler-411702 | 
-| Michroma | Police | Vernon Adams | SIL Open Font License, Version 1.1 | https://fonts.google.com/specimen/Michroma | 
+| Starter Assets | Pack | Unity Technologies | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/3d/characters/first-person-third-person-character-controllers-196526 |
+| Cinemachine | Package (caméra) | Unity Technologies | Unity Companion License | https://unity.com/unity/features/editor/art-and-design/cinemachine |
+| Skybox Series Free | Ciel | Avionx | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/2d/textures-materials/sky/sky-series-collection-101490 |
+| Soft UI SFX Free - Cozy UI Sampler | Sons | heyheythere | Standard Unity Asset Store EULA | https://assetstore.unity.com/packages/audio/sound-fx/soft-ui-sfx-free-cozy-ui-sampler-411702 |
+| SD Rub DJ FX | Son (note ratée) | SoundReality | Pixabay Content License | https://pixabay.com/sound-effects/film-special-effects-sd-rub-dj-fx-344131 |
 | Collider Event System | Script | Jean-François Cartier | MIT License | https://github.com/jfcmontmorency/collider-event-system |
+| Michroma | Police | Vernon Adams | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Michroma |
+| Orbitron | Police | Matt McInerney | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Orbitron |
+| Interbeing | Musique (menu) | Zeekbazar | Pixabay Content License | https://pixabay.com/fr/music/optimiste-interbeing-450310 |
+| Shoujo Rei | Musique (niveau 1) | MikitoP | Oeuvres de fans non commerciales permises, avec crédit | https://www.youtube.com/watch?v=JW3N-HvU0MA |
+| Shoujo Rei (MIDI) | Guide MIDI (niveau 1) | ChizanP | Oeuvres de fans non commerciales permises, avec crédit | https://onlinesequencer.net/4976041 |
+| Living Millennium | Musique (niveau 2) | iyowa | Oeuvres de fans non commerciales permises, avec crédit | https://www.youtube.com/watch?v=8XbcFE7Hl2Q |
+| Living Millennium (MIDI) | Guide MIDI (niveau 2) | (Aucun auteur lié) | Oeuvres de fans non commerciales permises, avec crédit | https://onlinesequencer.net/4418984 |
+| Charles | Musique (niveau 3) | Balloon | Tous droits réservés, Oeuvres de fans non commerciales permises, avec crédit | https://www.youtube.com/watch?v=TA5OFS_xX0c |
+| Charles (MIDI) | Guide MIDI (niveau 3) | horsecel | Tous droits réservés, Oeuvres de fans non commerciales permises, avec crédit | https://onlinesequencer.net/3749057 |
