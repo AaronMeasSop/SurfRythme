@@ -34,7 +34,7 @@ https://aaronmeassop.itch.io/surf-rythme
 | Shoujo Rei | Musique (niveau 1) | MikitoP | Oeuvres de fans non commerciales permises, avec crédit https://mikitop.com/guideline/ | https://www.youtube.com/watch?v=JW3N-HvU0MA |
 | Shoujo Rei (MIDI) | Guide MIDI (niveau 1) | ChizanP | Oeuvres de fans non commerciales permises, avec crédit https://mikitop.com/guideline/ | https://onlinesequencer.net/4976041 |
 | Living Millennium | Musique (niveau 2) | iyowa | Usage non commercial permis avec crédit du compositeur et lien vers la chanson originale https://note.com/igusuri_please/n/n03cf704465bf | https://www.youtube.com/watch?v=8XbcFE7Hl2Q |
-| Living Millennium (MIDI) | Guide MIDI (niveau 2) | Usage non commercial permis avec crédit du compositeur et lien vers la chanson originale https://note.com/igusuri_please/n/n03cf704465bf | https://onlinesequencer.net/4418984 |
+| Living Millennium (MIDI) | Guide MIDI (niveau 2) | (Aucun auteur lié) | Usage non commercial permis avec crédit du compositeur et lien vers la chanson originale https://note.com/igusuri_please/n/n03cf704465bf | https://onlinesequencer.net/4418984 |
 | Charles | Musique (niveau 3) | Balloon | Oeuvres dérivées non lucratives permises https://www.tabloid0120.com/contact/ | https://www.youtube.com/watch?v=TA5OFS_xX0c |
 | Charles (MIDI) | Guide MIDI (niveau 3) | horsecel | Oeuvres dérivées non lucratives permises https://www.tabloid0120.com/contact/ | https://onlinesequencer.net/3749057 |
 | Nomad | Musique (niveau 3) | Balloon | Oeuvres dérivées non lucratives permises https://www.tabloid0120.com/contact/ | https://www.youtube.com/watch?v=w4gbzaPcAwo |
