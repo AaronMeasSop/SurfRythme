@@ -31,10 +31,10 @@ https://aaronmeassop.itch.io/surf-rythme
 | Michroma | Police | Vernon Adams | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Michroma |
 | Orbitron | Police | Matt McInerney | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Orbitron |
 | Interbeing | Musique (menu) | Zeekbazar | Pixabay Content License | https://pixabay.com/fr/music/optimiste-interbeing-450310 |
-| Shoujo Rei | Musique (niveau 1) | MikitoP | Oeuvres de fans non commerciales permises, avec crédit | https://www.youtube.com/watch?v=JW3N-HvU0MA |
-| Shoujo Rei (MIDI) | Guide MIDI (niveau 1) | ChizanP | Oeuvres de fans non commerciales permises, avec crédit | https://onlinesequencer.net/4976041 |
-| Living Millennium | Musique (niveau 2) | iyowa | Oeuvres de fans non commerciales permises, avec crédit | https://www.youtube.com/watch?v=8XbcFE7Hl2Q |
-| Living Millennium (MIDI) | Guide MIDI (niveau 2) | (Aucun auteur lié) | Oeuvres de fans non commerciales permises, avec crédit | https://onlinesequencer.net/4418984 |
-| Charles | Musique (niveau 3) | Balloon | Tous droits réservés, Oeuvres de fans non commerciales permises, avec crédit | https://www.youtube.com/watch?v=TA5OFS_xX0c |
-| Charles (MIDI) | Guide MIDI (niveau 3) | horsecel | Tous droits réservés, Oeuvres de fans non commerciales permises, avec crédit | https://onlinesequencer.net/3749057 |
-| Nomad | Musique (niveau 3) | Balloon | Tous droits réservés, Oeuvres de fans non commerciales permises, avec crédit | https://www.youtube.com/watch?v=w4gbzaPcAwo |
+| Shoujo Rei | Musique (niveau 1) | MikitoP | Oeuvres de fans non commerciales permises, avec crédit https://mikitop.com/guideline/ | https://www.youtube.com/watch?v=JW3N-HvU0MA |
+| Shoujo Rei (MIDI) | Guide MIDI (niveau 1) | ChizanP | Oeuvres de fans non commerciales permises, avec crédit https://mikitop.com/guideline/ | https://onlinesequencer.net/4976041 |
+| Living Millennium | Musique (niveau 2) | iyowa | Usage non commercial permis avec crédit du compositeur et lien vers la chanson originale https://note.com/igusuri_please/n/n03cf704465bf | https://www.youtube.com/watch?v=8XbcFE7Hl2Q |
+| Living Millennium (MIDI) | Guide MIDI (niveau 2) | Usage non commercial permis avec crédit du compositeur et lien vers la chanson originale https://note.com/igusuri_please/n/n03cf704465bf | https://onlinesequencer.net/4418984 |
+| Charles | Musique (niveau 3) | Balloon | Oeuvres dérivées non lucratives permises https://www.tabloid0120.com/contact/ | https://www.youtube.com/watch?v=TA5OFS_xX0c |
+| Charles (MIDI) | Guide MIDI (niveau 3) | horsecel | Oeuvres dérivées non lucratives permises https://www.tabloid0120.com/contact/ | https://onlinesequencer.net/3749057 |
+| Nomad | Musique (niveau 3) | Balloon | Oeuvres dérivées non lucratives permises https://www.tabloid0120.com/contact/ | https://www.youtube.com/watch?v=w4gbzaPcAwo |
